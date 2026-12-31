@@ -1,0 +1,4 @@
+{
+ "text": "{\"ver\":\"1.11.3\",\"mac\":{\"name\":\"Melisma-v1.11.3-mac.dmg\",\"size\":5428736,\"sha\":\"5b69cd0e34488c7041b7705387cb88b5882046206184a4f08f352356cb830903\"},\"windows\":{\"name\":\"Melisma-v1.11.3-windows-setup.exe\",\"size\":4480517,\"sha\":\"5b29844c519af2ca75766c277f1f53c35f1147730bbc855c5a03463352580c02\"}}",
+ "sig": "50116fe7dba99f344d06d7b9edd6d0ae37d0838eac56f9948c7b57b3d7c3310cedb987790b021bfd46ef5ca297022d335dc59fe9d24a7340a4469e809e6f070b"
+}
