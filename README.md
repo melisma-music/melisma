@@ -18,11 +18,12 @@ The app is in beta. Its interface is in English and Russian. The songs, artists 
 
 - **Aura** plays similar songs one after another, starting from a song, a playlist or your likes. The light follows the kick and the snare.
 - **Other versions** of a song are one click away, and Melisma remembers the one you chose.
-- **Lyrics** move with the song. For many songs every word lights up in time.
+- **Lyrics** move with the song. For many songs every word lights up in time. You can paste or edit the text yourself.
 - **Speed** makes a song slower and lower or faster and higher, like tape, from 0.6× to 1.5×.
 - **No vocals** removes the voice while the song plays, right on your computer. The models are downloaded only when you press the button.
+- **Full-window player** opens with a click on the cover, and a **mini player** stays on top of other windows.
 - **Equalizer** with presets and bass boost.
-- **Offline**: download songs, albums and playlists and listen without a connection.
+- **Offline**: download songs, albums and playlists and listen without a connection. Choose any folder for them, even on an external drive.
 
 <p align="center">
   <img src="assets/lyrics.webp" width="49%" alt="Lyrics next to the cover, the current line lights up word by word">
@@ -32,7 +33,7 @@ The app is in beta. Its interface is in English and Russian. The songs, artists 
 ## Your music
 
 - Likes, playlists with their own badges, and history.
-- Moving playlists from Spotify, Apple Music, YouTube, SoundCloud, Deezer and TIDAL by link, list or file. A playlist opened by link has to be public.
+- Moving playlists from Spotify, Apple Music, YouTube, SoundCloud, Deezer and TIDAL by link, list or file. A playlist opened by link has to be public. You can also drag songs from Spotify straight into a playlist.
 - New releases of artists you follow, and charts by country.
 - A backup in iCloud Drive on Mac and in Documents on Windows.
 
@@ -43,7 +44,7 @@ The app is in beta. Its interface is in English and Russian. The songs, artists 
 
 ## Signing in
 
-Only if you want to. Signing in with Discord adds ratings from 1 to 10, friends, and the same likes and playlists on all your computers. Melisma does not ask for your email. You can hide what you are listening to, or delete the account from the server.
+Only if you want to. Signing in with Discord adds ratings from 1 to 10, friends, and the same likes, playlists and settings on all your computers. A song that plays on one computer can go on from the same second on another. History and statistics go to the account only if you allow it, and only you see them. Melisma does not ask for your email. You can hide what you are listening to, or delete the account from the server.
 
 ## Install on Mac
 

@@ -1,4 +1,4 @@
 {
- "text": "{\"ver\":\"1.13.0\",\"mac\":{\"name\":\"Melisma-v1.13.0-mac.dmg\",\"size\":6033408,\"sha\":\"67bdf31664c1fcdd771c1648516c1b068729f63c41871dac8143be587f615b49\"},\"windows\":{\"name\":\"Melisma-v1.13.0-windows-setup.exe\",\"size\":5953445,\"sha\":\"15be583243a185819fba7b902e018083dfce5df59a4afe1d6cc5b85faafde836\"}}",
- "sig": "d4ad0876071c1e1436bbba7406401d60553ffc38025ff7f2668220ad4b486c654a64d4ecc2910e1b228b8ad4adaa80dddd9d9158edcfcffa964b7550e1f84803"
+ "text": "{\"ver\":\"1.14.0\",\"mac\":{\"name\":\"Melisma-v1.14.0-mac.dmg\",\"size\":6199808,\"sha\":\"93126b229290202f6d8322f4edf9675bc158f4f52b4986573f71ece2754d8fd3\"},\"windows\":{\"name\":\"Melisma-v1.14.0-windows-setup.exe\",\"size\":6122950,\"sha\":\"b2f927fadda06ec881f5a48907abce5156a077eb9f173a7b16a270a6811018e2\"}}",
+ "sig": "dd9e5fe52ea2b5c6737e84b6ffa9ee6b6ea5ddf48865195db9419fe91d3c0454a506c5ef95606c9013f4d58cf47859894e62520ab69cdef2c8c3d8dc6bbc4c0c"
 }
