@@ -44,7 +44,7 @@ The app is in beta. Its interface is in English and Russian. The songs, artists 
 
 ## Signing in
 
-Only if you want to. Signing in with Discord adds ratings from 1 to 10, friends, and the same likes, playlists and settings on all your computers. A song that plays on one computer can go on from the same second on another. History and statistics go to the account only if you allow it, and only you see them. Melisma does not ask for your email. You can hide what you are listening to, or delete the account from the server.
+Only if you want to. Signing in with Discord adds ratings from 1 to 10, friends, and the same likes, playlists and settings on all your computers. A song that plays on one computer can go on from the same second on another. History and statistics from all your devices add up in the account by themselves, and only you see them. Melisma does not ask for your email. You can hide what you are listening to, or delete the account from the server.
 
 ## Install on Mac
 
